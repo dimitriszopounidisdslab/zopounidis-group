@@ -76,6 +76,14 @@ section{border-top:1px solid var(--rule);padding:88px 0}
 .latest.flat{margin:8px 0 20px}
 .founder .latest h3{font-family:var(--serif);letter-spacing:-.015em;font-weight:700;font-size:1.15rem;line-height:1.35;margin:0 0 6px}
 .menu{display:none;font:inherit;font-size:14px;font-weight:500;background:none;border:1px solid var(--carbon);color:var(--carbon);padding:8px 14px;cursor:pointer;border-radius:0}
+.hero .meta{list-style:none;margin:40px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px 28px}
+.hero .meta li{font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--pewter)}
+.list{list-style:none;margin:0;padding:0;border-top:1px solid var(--carbon)}
+.list li{padding:16px 0;border-bottom:1px solid var(--rule)}
+.list li span{display:block;font-size:.9rem;color:var(--pewter);margin-top:2px}
+.list.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));column-gap:48px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:40px 48px}
+h3.sub{font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--pewter);margin:0 0 14px}
 .principles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));border-top:1px solid var(--carbon)}
 .principle{padding:28px 28px 28px 0;border-bottom:1px solid var(--rule)}
 .principle .num{font-size:13px;font-weight:500;color:var(--pewter);letter-spacing:.12em}
@@ -140,7 +148,9 @@ footer.site p{margin:0;font-size:14px;max-width:62ch}
         <li><a href="#zaa">Advisory</a></li>
         <li><a href="#cao">Observatory</a></li>
         <li><a href="#aviationlife">Aviationlife.gr</a></li>
+        <li><a href="#experience">Experience</a></li>
         <li><a href="#principles">Principles</a></li>
+        <li><a href="#research">Research</a></li>
         <li><a href="#founder">Founder</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -154,6 +164,7 @@ footer.site p{margin:0;font-size:14px;max-width:62ch}
       <p class="label">Zopounidis Group</p>
       <h1>From data to defensible decisions.</h1>
       <p class="lede">Zopounidis Group is the collective name for the three ventures founded by Dimitris Zopounidis: a business analytics and data science advisory, an independent aviation and tourism research observatory, and a platform for data-driven aviation research. Each works under its own name. They share one method: quantitative analysis, stated assumptions and a clear link to the decision at hand.</p>
+      <ul class="meta"><li>Business analytics</li><li>Aviation research</li><li>Decision analysis</li></ul>
     </div>
   </div>
 
@@ -229,6 +240,24 @@ footer.site p{margin:0;font-size:14px;max-width:62ch}
     </div>
   </section>
 
+  <section id="experience" aria-labelledby="experience-title">
+    <div class="wrap">
+      <div class="head">
+        <p class="label">Experience</p>
+        <h2 id="experience-title">Selected experience.</h2>
+        <p>Work carried out across the Group’s ventures and by its founder in research and institutional settings.</p>
+      </div>
+      <ul class="list two">
+        <li>Data maturity assessment and management indicators for a large water utility operating critical infrastructure<span>Zopounidis Analytics &amp; Advisory</span></li>
+        <li>AI risk management methodology for a major financial institution<span>Research, Technical University of Crete</span></li>
+        <li>Sustainability performance index for regional airports, using multi-criteria analysis<span>Doctoral research</span></li>
+        <li>Air connectivity stress-testing tool for airports and destinations<span>Zopounidis Analytics &amp; Advisory</span></li>
+        <li>Annual survey of departing airline passengers, seven waves since 2020<span>Crete Aviation Observatory</span></li>
+        <li>Monthly aviation and tourism report for the hotel sector<span>Crete Aviation Observatory</span></li>
+      </ul>
+    </div>
+  </section>
+
   <section id="principles" aria-labelledby="principles-title">
     <div class="wrap">
       <div class="head">
@@ -260,6 +289,37 @@ footer.site p{margin:0;font-size:14px;max-width:62ch}
     </div>
   </section>
 
+  <section id="research" aria-labelledby="research-title">
+    <div class="wrap">
+      <div class="head">
+        <p class="label">Research</p>
+        <h2 id="research-title">Grounded in doctoral research.</h2>
+        <p>The Group’s methods draw on doctoral research at the Data Science Laboratory, School of Production Engineering and Management, Technical University of Crete.</p>
+      </div>
+      <div class="cols">
+        <div>
+          <h3 class="sub">Research themes</h3>
+          <ul class="list">
+            <li>Airport sustainability assessment</li>
+            <li>ESG and financial performance in air transport</li>
+            <li>Data-to-decision processes in organisations</li>
+            <li>Machine learning applications in aviation</li>
+            <li>Multiple criteria decision aiding</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="sub">Recognition and affiliations</h3>
+          <ul class="list">
+            <li>SkyImpact Challenge 2026, Award of Excellence (3rd place)<span>Team project Door-to-Gate, July 2026</span></li>
+            <li>EURO Working Group on Multiple Criteria Decision Aiding<span>Member</span></li>
+            <li><i>Artificial Intelligence and Applications in Management</i> (2024)<span>Book, co-author</span></li>
+            <li>Data Science Laboratory, Technical University of Crete<span>Doctoral research</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="founder" aria-labelledby="founder-title">
     <div class="wrap">
       <div class="head">
@@ -274,13 +334,11 @@ footer.site p{margin:0;font-size:14px;max-width:62ch}
           <p>Dimitris Zopounidis is a PhD Candidate in Business Analytics and Data-to-Decision Strategy at the Data Science Laboratory, School of Production Engineering and Management, Technical University of Crete. His work combines business analytics, multiple criteria decision analysis and machine learning, applied to aviation, tourism, infrastructure and finance.</p>
           <ul class="facts">
             <li>Founder of Zopounidis Analytics &amp; Advisory, the Crete Aviation Observatory and Aviationlife.gr</li>
-            <li>Member, EURO Working Group on Multiple Criteria Decision Aiding</li>
           </ul>
           <div class="latest flat">
             <p class="label">Latest</p>
             <ul>
               <li><time datetime="2026-11">November 2026</time><h3>From Data to Decisions: Europe’s New Challenge</h3><p>An analysis of the quality of public decision-making and its link to European competitiveness, published on LinkedIn.</p></li>
-              <li><time datetime="2026-07">July 2026</time><h3>SkyImpact Challenge 2026: Award of Excellence</h3><p>Third place for the team project Door-to-Gate, as a member of the interdisciplinary team.</p></li>
             </ul>
           </div>
           <div class="links">

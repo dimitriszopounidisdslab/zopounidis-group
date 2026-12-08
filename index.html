@@ -1,98 +1,125 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zopounidis Group | From data to defensible decisions</title>
-<meta name="description" content="Zopounidis Group brings together Zopounidis Analytics & Advisory, the Crete Aviation Observatory and Aviationlife.gr: research-led analytics for aviation, tourism, infrastructure, utilities and finance.">
+<meta name="description" content="Zopounidis Group is the collective name for Zopounidis Analytics &amp; Advisory, the Crete Aviation Observatory and Aviationlife.gr, the ventures founded by Dimitris Zopounidis.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Zopounidis Group">
-<meta property="og:description" content="From data to defensible decisions. Research-led analytics and advisory, founded by Dimitris Zopounidis.">
+<meta property="og:description" content="From data to defensible decisions. Zopounidis Analytics &amp; Advisory | Crete Aviation Observatory | Aviationlife.gr">
 <meta property="og:url" content="https://dimitriszopounidisdslab.github.io/zopounidis-group/">
 <meta property="og:image" content="https://dimitriszopounidisdslab.github.io/zopounidis-group/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#141414">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Serif:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --ink:#0B0E13; --graphite:#1F2124; --steel:#5C6670; --mist:#8A93A3; --ice:#9FB4C7;
-  --paper:#FAF8F4; --white:#FFFFFF; --rule:#E2DED6; --link:#2F4A63;
-  --serif:"IBM Plex Serif",Georgia,serif; --sans:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+  --carbon:#141414; --iron:#3A3A3A; --pewter:#666666; --ash:#9A9A9A; --silver:#CFCFCF;
+  --rule:#DEDEDA; --paper:#FAFAF8; --white:#FFFFFF;
+  --serif:"Manrope",Arial,sans-serif; --sans:"Manrope",Arial,sans-serif;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--graphite);font-family:var(--sans);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
-a{color:var(--link);text-underline-offset:3px}
-a:hover{color:var(--ink)}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--carbon);font-family:var(--sans);font-size:17px;line-height:1.65;overflow-wrap:break-word}
 img{max-width:100%;display:block}
+a{color:var(--carbon);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--iron);text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--carbon);outline-offset:3px}
+.skip{position:absolute;left:-9999px;top:0}
+.skip:focus{left:16px;top:16px;background:var(--carbon);color:var(--paper);padding:8px 12px;z-index:10}
 .wrap{max-width:1160px;margin:0 auto;padding:0 24px}
-.skip{position:absolute;left:-9999px}
-.skip:focus{left:16px;top:16px;background:var(--ink);color:var(--paper);padding:8px 12px;z-index:10}
-:focus-visible{outline:2px solid var(--link);outline-offset:3px}
-.label{font-family:var(--mono);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--steel)}
+.label{font-size:12px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--pewter);margin:0}
 
 header.site{border-bottom:1px solid var(--rule)}
-header.site .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding-top:22px;padding-bottom:22px}
-.brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--ink)}
-.brand img{height:42px;width:auto}
-nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 26px}
-nav a{font-family:var(--mono);font-size:13px;letter-spacing:.06em;color:var(--graphite);text-decoration:none;display:inline-block;padding:10px 0}
-nav a:hover{color:var(--link);text-decoration:underline}
+header.site .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 32px;padding-top:22px;padding-bottom:22px}
+.brand img{height:34px;width:auto}
+nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0 24px}
+nav a{display:inline-block;padding:10px 0;font-size:14px;font-weight:500;text-decoration:none;color:var(--iron)}
+nav a:hover{color:var(--carbon);text-decoration:underline}
 
-.hero{padding:112px 0 96px}
-.hero h1{font-family:var(--serif);font-weight:700;font-size:clamp(2.4rem,5.6vw,4.4rem);line-height:1.06;letter-spacing:-.01em;margin:22px 0 28px;color:var(--ink);max-width:14ch}
-.hero p.lede{font-size:clamp(1.05rem,1.6vw,1.25rem);max-width:58ch;margin:0;color:var(--graphite)}
-.hero .meta{margin-top:40px;display:flex;flex-wrap:wrap;gap:8px 28px}
+.hero{padding:104px 0 96px}
+.hero h1{font-family:var(--serif);font-weight:800;font-size:clamp(2.5rem,6.4vw,5rem);line-height:1.04;letter-spacing:-.01em;margin:24px 0 32px;max-width:13ch}
+.hero p.lede{font-size:clamp(1.05rem,1.7vw,1.25rem);max-width:60ch;margin:0;color:var(--iron)}
 
 section{border-top:1px solid var(--rule);padding:88px 0}
-.sec-head{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin-bottom:48px}
-.sec-head h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.7rem,3vw,2.3rem);line-height:1.2;margin:0;color:var(--ink);max-width:28ch}
-.sec-head p{margin:0;max-width:62ch;color:var(--steel)}
+.head{display:grid;gap:14px;margin-bottom:48px}
+.head h2{font-family:var(--serif);letter-spacing:-.015em;font-weight:700;font-size:clamp(1.75rem,3.2vw,2.5rem);line-height:1.15;margin:0;max-width:24ch}
+.head p{margin:0;max-width:62ch;color:var(--iron)}
 
-.ventures{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
-.venture{background:var(--white);border:1px solid var(--rule);display:flex;flex-direction:column}
-.venture .mark{display:flex;align-items:center;gap:16px;padding:24px 24px 0}
-.venture .mark img{width:64px;height:64px;border:1px solid var(--rule)}
-.venture .body{padding:22px 24px 26px;display:flex;flex-direction:column;gap:12px;flex-grow:1}
-.venture h3{font-family:var(--serif);font-weight:600;font-size:1.3rem;line-height:1.3;margin:0;color:var(--ink)}
-.venture p{margin:0;font-size:.98rem;flex-grow:1}
-.venture a.more{font-family:var(--mono);font-size:13px;letter-spacing:.04em;padding:10px 0 0;display:inline-block}
-
-.principles{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0;border-top:1px solid var(--rule)}
+.intro .head{margin-bottom:32px}
+.index{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));border-top:1px solid var(--carbon)}
+.index li{border-bottom:1px solid var(--rule)}
+.index a{display:flex;align-items:center;gap:16px;padding:18px 16px 18px 0;text-decoration:none;font-family:var(--serif);letter-spacing:-.015em;font-weight:700;font-size:1.15rem;line-height:1.3}
+.index a:hover span{text-decoration:underline}
+.index img{width:56px;height:56px;border:1px solid var(--rule);background:var(--white);flex:none}
+.venture .grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px 72px}
+.venture .about{display:flex;flex-direction:column;gap:16px}
+.venture .about p{margin:0;max-width:56ch}
+.venture .mark{width:96px;height:96px;border:1px solid var(--rule);background:var(--white)}
+.venture .mark img{width:100%;height:100%;object-fit:contain}
+.venture h2{font-family:var(--serif);letter-spacing:-.015em;font-weight:800;font-size:clamp(1.6rem,3vw,2.25rem);line-height:1.15;margin:0}
+.venture a.more{font-size:15px;font-weight:500;padding:10px 0;align-self:flex-start}
+.latest ul{list-style:none;margin:12px 0 0;padding:0;border-top:1px solid var(--carbon)}
+.latest li{padding:20px 0;border-bottom:1px solid var(--rule)}
+.latest time{display:block;font-size:13px;font-weight:500;letter-spacing:.06em;color:var(--pewter);margin-bottom:6px}
+.latest h3{font-family:var(--serif);letter-spacing:-.015em;font-weight:700;font-size:1.15rem;line-height:1.35;margin:0 0 6px}
+.latest p{margin:0;color:var(--iron);font-size:.97rem}
+.latest.flat{margin:8px 0 20px}
+.founder .latest h3{font-family:var(--serif);letter-spacing:-.015em;font-weight:700;font-size:1.15rem;line-height:1.35;margin:0 0 6px}
+.menu{display:none;font:inherit;font-size:14px;font-weight:500;background:none;border:1px solid var(--carbon);color:var(--carbon);padding:8px 14px;cursor:pointer;border-radius:0}
+.principles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));border-top:1px solid var(--carbon)}
 .principle{padding:28px 28px 28px 0;border-bottom:1px solid var(--rule)}
-.principle .num{font-family:var(--mono);font-size:12px;color:var(--steel);letter-spacing:.12em}
-.principle h3{font-family:var(--serif);font-weight:600;font-size:1.15rem;margin:10px 0 8px;color:var(--ink)}
-.principle p{margin:0;font-size:.96rem;color:var(--graphite)}
+.principle .num{font-size:13px;font-weight:500;color:var(--pewter);letter-spacing:.12em}
+.principle h3{font-family:var(--serif);letter-spacing:-.015em;font-weight:700;font-size:1.2rem;margin:10px 0 8px}
+.principle p{margin:0;font-size:.97rem;color:var(--iron)}
 
-.research{display:flex;flex-wrap:wrap;gap:48px}
-.research .col{flex:1 1 320px;min-width:0}
-.research h3{font-family:var(--mono);font-weight:400;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--steel);margin:0 0 16px}
-.list{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
-.list li{padding:14px 0;border-bottom:1px solid var(--rule)}
-.list li span{display:block;font-size:.9rem;color:var(--steel)}
-.list.experience{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));column-gap:48px}
-
-.founder{display:flex;flex-wrap:wrap;gap:48px}
-.founder .who{flex:1 1 260px}
-.founder .bio{flex:999 1 520px;min-width:0}
-.founder h3{font-family:var(--serif);font-weight:600;font-size:1.6rem;margin:0 0 6px;color:var(--ink)}
+.founder{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px 64px;border-top:1px solid var(--carbon);padding-top:32px}
+.founder h3{font-family:var(--serif);letter-spacing:-.015em;font-weight:800;font-size:1.75rem;line-height:1.2;margin:0 0 6px}
 .founder .bio p{margin:0 0 16px;max-width:66ch}
-.links{display:flex;flex-wrap:wrap;gap:4px 24px;font-family:var(--mono);font-size:13px}
-.links a{display:inline-block;padding:10px 0}
+.facts{list-style:none;margin:8px 0 24px;padding:0;border-top:1px solid var(--rule)}
+.facts li{padding:12px 0;border-bottom:1px solid var(--rule);font-size:.97rem}
+.links{display:flex;flex-wrap:wrap;gap:0 28px}
+.links a{display:inline-block;padding:10px 0;font-size:15px;font-weight:500}
 
-footer.site{background:var(--ink);color:#C3C9D2}
-footer.site .wrap{padding-top:64px;padding-bottom:48px;display:flex;flex-direction:column;gap:32px}
-footer .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:32px}
-footer img.wm{height:50px;width:auto}
-footer .contact{font-family:var(--mono);font-size:14px;line-height:1.9}
-footer .contact a{color:#E9EDF2}
-footer .contact a:hover{color:var(--ice)}
-footer .note{font-size:.88rem;color:var(--mist);max-width:80ch;border-top:1px solid #222831;padding-top:24px}
-@media (max-width:640px){.hero{padding:72px 0 64px}section{padding:64px 0}}
+.contact{background:var(--carbon);color:var(--paper);border-top:0}
+.contact .head h2{color:var(--paper)}
+.contact .head p{color:var(--silver)}
+.contact .label{color:var(--ash)}
+.mail{font-family:var(--serif);letter-spacing:-.015em;font-weight:700;font-size:clamp(1.25rem,3.4vw,2rem);color:var(--paper);text-decoration-thickness:1px}
+.mail:hover{color:var(--silver)}
+footer.site{background:var(--carbon);color:var(--ash);border-top:1px solid var(--iron)}
+footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;padding-top:36px;padding-bottom:40px}
+footer.site img{height:28px;width:auto}
+footer.site p{margin:0;font-size:14px;max-width:62ch}
+
+@media (max-width:860px){
+  .venture .grid{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:720px){
+  header.site .wrap{padding-top:16px;padding-bottom:16px}
+  .brand img{height:28px}
+  header.site .wrap{flex-wrap:wrap;gap:12px 16px}
+  .brand{flex:1 1 auto;min-width:0}
+  .menu{display:inline-block;flex:none}
+  nav{flex-basis:100%;display:none}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:0;border-top:1px solid var(--rule);margin-top:4px}
+  nav a{display:block;padding:14px 0;border-bottom:1px solid var(--rule);font-size:16px}
+  .hero{padding:56px 0 48px}
+  section{padding:56px 0}
+  .founder{grid-template-columns:minmax(0,1fr)}
+  .principle{padding-right:0}
+  .index a{padding-right:0}
+}
 </style>
 </head>
 <body>
@@ -100,13 +127,14 @@ footer .note{font-size:.88rem;color:var(--mist);max-width:80ch;border-top:1px so
 
 <header class="site">
   <div class="wrap">
-    <a class="brand" href="./" aria-label="Zopounidis Group, home"><img src="zopounidis-group-wordmark-ink.svg" alt="Zopounidis Group"></a>
+    <a class="brand" href="./" aria-label="Zopounidis Group, home"><img src="zg-wordmark.svg" alt="Zopounidis Group" width="220" height="29"></a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav-list">Menu</button>
     <nav aria-label="Main">
-      <ul>
-        <li><a href="#ventures">Ventures</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#approach">Approach</a></li>
-        <li><a href="#research">Research</a></li>
+      <ul id="nav-list">
+        <li><a href="#zaa">Advisory</a></li>
+        <li><a href="#cao">Observatory</a></li>
+        <li><a href="#aviationlife">Aviationlife.gr</a></li>
+        <li><a href="#principles">Principles</a></li>
         <li><a href="#founder">Founder</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -117,130 +145,110 @@ footer .note{font-size:.88rem;color:var(--mist);max-width:80ch;border-top:1px so
 <main id="main">
   <div class="hero">
     <div class="wrap">
-      <div class="label">Zopounidis Group</div>
+      <p class="label">Zopounidis Group</p>
       <h1>From data to defensible decisions.</h1>
-      <p class="lede">Zopounidis Group brings together three ventures founded by Dimitris Zopounidis: a business analytics and data science advisory firm, an aviation and tourism research observatory for Crete, and a platform for data-driven aviation research. Each operates independently. What they share is a method: quantitative evidence, explicit assumptions, and analysis built around the decision it has to inform.</p>
-      <div class="meta">
-        <span class="label">Business analytics</span>
-        <span class="label">Aviation &amp; tourism research</span>
-        <span class="label">Decision analysis</span>
-      </div>
+      <p class="lede">Zopounidis Group is the collective name for the three ventures founded by Dimitris Zopounidis: a business analytics and data science advisory, an independent aviation and tourism research observatory, and a platform for data-driven aviation research. Each works under its own name. They share one method: quantitative analysis, stated assumptions and a clear link to the decision at hand.</p>
     </div>
   </div>
 
-  <section id="ventures" aria-labelledby="ventures-title">
+  <section id="ventures" class="intro" aria-labelledby="ventures-title">
     <div class="wrap">
-      <div class="sec-head">
-        <div class="label">01 | Ventures</div>
-        <h2 id="ventures-title">Three ventures, one standard of evidence.</h2>
+      <div class="head">
+        <p class="label">The ventures</p>
+        <h2 id="ventures-title">Three ventures, one standard of method.</h2>
       </div>
-      <div class="ventures">
-        <article class="venture">
-          <div class="mark"><img src="zaa-square.jpg" alt="Zopounidis Analytics &amp; Advisory logo"></div>
-          <div class="body">
-            <div class="label">Advisory</div>
-            <h3>Zopounidis Analytics &amp; Advisory</h3>
-            <p>Business analytics and data science advisory. Decision-support models, performance measurement frameworks and analytical tools for organisations in infrastructure, utilities, finance and tourism.</p>
-            <a class="more" href="https://dimitriszopounidisdslab.github.io/zopounidis-analytics/">Visit ZAA →</a>
-          </div>
-        </article>
-        <article class="venture">
-          <div class="mark"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9Ii0yMCAtMjAgMTQ4IDE0OCIgd2lkdGg9IjE0OCIgaGVpZ2h0PSIxNDgiPjxyZWN0IHg9Ii0yMCIgeT0iLTIwIiB3aWR0aD0iMTQ4IiBoZWlnaHQ9IjE0OCIgZmlsbD0iI0ZGRkZGRiIvPjxwYXRoIGZpbGw9IiMyNDUxOUEiIGQ9Ik01NC4wMDAgNTQuMDAwIEw5OS41MDAgNTQuMDAwIEE0NS41MDAgNDUuNTAwIDAgMCAwIDkxLjI3MSAyNy45MDIgWiIvPjxwYXRoIGZpbGw9IiMxQTIwMjciIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTAuMDAwIDU0LjAwMCBBNTQuMDAwIDU0LjAwMCAwIDEgMCAxMDguMDAwIDU0LjAwMCBBNTQuMDAwIDU0LjAwMCAwIDEgMCAwLjAwMCA1NC4wMDAgWiBNOS4wMDAgNTQuMDAwIEE0NS4wMDAgNDUuMDAwIDAgMSAwIDk5LjAwMCA1NC4wMDAgQTQ1LjAwMCA0NS4wMDAgMCAxIDAgOS4wMDAgNTQuMDAwIFoiLz48cGF0aCBmaWxsPSIjMUEyMDI3IiBkPSJNOC41MDAgNTEuNzUwIEw5OS41MDAgNTEuNzUwIEw5OS41MDAgNTYuMjUwIEw4LjUwMCA1Ni4yNTAgWiIvPjwvc3ZnPg==" alt="Crete Aviation Observatory logo"></div>
-          <div class="body">
-            <div class="label">Aviation &amp; tourism research</div>
-            <h3>Crete Aviation Observatory</h3>
-            <p>Independent aviation and tourism research for Crete, founded in Chania in 2021. Its Monthly Aviation &amp; Tourism Report covers route networks and connectivity, airline concentration and risk, aviation and tourism alignment, and the outlook, for airport, hotel and destination leadership.</p>
-            <a class="more" href="https://dimitriszopounidisdslab.github.io/cao_hub/">Visit CAO →</a>
-          </div>
-        </article>
-        <article class="venture">
-          <div class="mark"><img src="aviationlife-square.jpg" alt="Aviationlife.gr logo"></div>
-          <div class="body">
-            <div class="label">Aviation research</div>
-            <h3>Aviationlife.gr</h3>
-            <p>Data-driven aviation insights and research. Analyses of airports, airlines, connectivity, aviation finance and sustainability, with dedicated coverage of the airports of Crete.</p>
-            <a class="more" href="https://aviationlife.gr/">Visit Aviationlife.gr →</a>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section id="experience" aria-labelledby="experience-title">
-    <div class="wrap">
-      <div class="sec-head">
-        <div class="label">02 | Experience</div>
-        <h2 id="experience-title">Selected experience.</h2>
-        <p>Work carried out across the Group's ventures and by its founder in research and institutional settings.</p>
-      </div>
-      <ul class="list experience">
-            <li>Data maturity and KPI framework for a large water utility operating critical infrastructure<span>Zopounidis Analytics &amp; Advisory</span></li>
-            <li>AI risk management methodology for a major financial institution<span>Research, Technical University of Crete</span></li>
-            <li>Sustainability performance index for regional airports, using multi-criteria analysis<span>Doctoral research</span></li>
-            <li>Air connectivity stress-testing tool for airports and destinations<span>Zopounidis Analytics &amp; Advisory</span></li>
-            <li>Field survey of departing passengers in Crete<span>Research</span></li>
-            <li>Monthly aviation and tourism reports for the hotel sector<span>Crete Aviation Observatory</span></li>
+      <ul class="index">
+        <li><a href="#zaa"><img src="zaa-square.jpg" alt="" width="56" height="56"><span>Zopounidis Analytics &amp; Advisory</span></a></li>
+        <li><a href="#cao"><img src="cao-square-2027.png" alt="" width="56" height="56"><span>Crete Aviation Observatory</span></a></li>
+        <li><a href="#aviationlife"><img src="aviationlife-square.jpg" alt="" width="56" height="56"><span>Aviationlife.gr</span></a></li>
       </ul>
     </div>
   </section>
 
-  <section id="approach" aria-labelledby="approach-title">
-    <div class="wrap">
-      <div class="sec-head">
-        <div class="label">03 | Approach</div>
-        <h2 id="approach-title">How the work is done.</h2>
+  <section id="zaa" class="venture" aria-labelledby="zaa-title">
+    <div class="wrap grid">
+      <div class="about">
+        <p class="label">01 | Advisory</p>
+        <div class="mark"><img src="zaa-square.jpg" alt="Zopounidis Analytics &amp; Advisory logo" width="96" height="96"></div>
+        <h2 id="zaa-title">Zopounidis Analytics &amp; Advisory</h2>
+        <p>Business analytics and data science advisory for organisations in infrastructure, utilities, finance and tourism. All work is delivered personally by the founder.</p>
+        <p>Develops the Aviation Data Hub, an analytical platform for airport, airline and market data, in collaboration with the Crete Aviation Observatory.</p>
+        <a class="more" href="https://dimitriszopounidisdslab.github.io/zopounidis-analytics/">Visit Zopounidis Analytics &amp; Advisory</a>
       </div>
-      <div class="principles">
-        <div class="principle">
-          <div class="num">01</div>
-          <h3>Evidence first</h3>
-          <p>Conclusions follow from data that can be inspected and reproduced, not from assertion.</p>
-        </div>
-        <div class="principle">
-          <div class="num">02</div>
-          <h3>Explicit method</h3>
-          <p>Sources, assumptions and limitations are documented with every deliverable.</p>
-        </div>
-        <div class="principle">
-          <div class="num">03</div>
-          <h3>Decision orientation</h3>
-          <p>Analysis is framed around the decision it informs. Where objectives conflict, trade-offs are made visible through multi-criteria decision analysis.</p>
-        </div>
-        <div class="principle">
-          <div class="num">04</div>
-          <h3>Independence</h3>
-          <p>Each venture keeps its own mandate. Advisory engagements do not shape the Observatory's findings or the editorial content of Aviationlife.gr.</p>
-        </div>
+      <div class="latest">
+        <p class="label">Latest</p>
+        <ul>
+          <li><time datetime="2026-11">November 2026</time><h3>A new advisory project in critical infrastructure</h3><p>Work has begun with a large water utility operating critical infrastructure. The project starts with a data maturity assessment and builds management indicators for reporting and decisions.</p></li>
+        </ul>
       </div>
     </div>
   </section>
 
-  <section id="research" aria-labelledby="research-title">
-    <div class="wrap">
-      <div class="sec-head">
-        <div class="label">04 | Research</div>
-        <h2 id="research-title">Grounded in doctoral research.</h2>
-        <p>The Group's methods draw on research at the Data Science Laboratory, School of Production Engineering and Management, Technical University of Crete.</p>
+  <section id="cao" class="venture" aria-labelledby="cao-title">
+    <div class="wrap grid">
+      <div class="about">
+        <p class="label">02 | Aviation and tourism research</p>
+        <div class="mark"><img src="cao-square-2027.png" alt="Crete Aviation Observatory logo" width="96" height="96"></div>
+        <h2 id="cao-title">Crete Aviation Observatory</h2>
+        <p>Independent aviation and tourism research, founded in 2021. Turns flight schedules, airport statistics and passenger surveys into clear readings for airports, hoteliers and destination planners.</p>
+        <a class="more" href="https://dimitriszopounidisdslab.github.io/cao_hub/">Visit the Crete Aviation Observatory</a>
       </div>
-      <div class="research">
-        <div class="col">
-          <h3>Research themes</h3>
-          <ul class="list">
-            <li>Airport sustainability assessment</li>
-            <li>ESG and financial performance in air transport</li>
-            <li>Data-to-decision processes in organisations</li>
-            <li>Machine learning applications in aviation</li>
-            <li>Multiple criteria decision aiding</li>
-          </ul>
+      <div class="latest">
+        <p class="label">Latest</p>
+        <ul>
+          <li><time datetime="2026-12">December 2026</time><h3>A new identity for 2027</h3><p>The Observatory introduces a new visual identity and now carries the endorsement “A member of Zopounidis Group”.</p></li>
+          <li><time datetime="2026">2026</time><h3>Seventh annual passenger survey</h3><p>The 2026 wave completes seven annual waves of the passenger survey since 2020, with more than 14,000 responses in total.</p></li>
+          <li><time>Monthly</time><h3>Monthly Aviation &amp; Tourism Report</h3><p>A monthly briefing for airport, hotel and destination leadership.</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="aviationlife" class="venture" aria-labelledby="al-title">
+    <div class="wrap grid">
+      <div class="about">
+        <p class="label">03 | Aviation research</p>
+        <div class="mark"><img src="aviationlife-square.jpg" alt="Aviationlife.gr logo" width="96" height="96"></div>
+        <h2 id="al-title">Aviationlife.gr</h2>
+        <p>Data-driven aviation research and articles since December 2020. Analyses of airports, airlines, connectivity, aviation finance and sustainability.</p>
+        <a class="more" href="https://aviationlife.gr/">Visit Aviationlife.gr</a>
+      </div>
+      <div class="latest">
+        <p class="label">Latest</p>
+        <ul>
+          <li><time datetime="2026-11">November 2026</time><h3>Swissair: The Economics of Elegance and the Anatomy of an Aviation Empire</h3><p>An analysis of the economics and history of Swissair.</p></li>
+          <li><time datetime="2026-11">November 2026</time><h3>James Bond and the Evolution of Aviation</h3><p>Aviation history told through the James Bond films.</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="principles" aria-labelledby="principles-title">
+    <div class="wrap">
+      <div class="head">
+        <p class="label">Principles</p>
+        <h2 id="principles-title">How the work is done.</h2>
+      </div>
+      <div class="principles">
+        <div class="principle">
+          <div class="num">01</div>
+          <h3>Data first</h3>
+          <p>Conclusions follow from data that can be inspected and reproduced, not from assertion.</p>
         </div>
-        <div class="col">
-          <h3>Recognition and affiliations</h3>
-          <ul class="list">
-            <li>SkyImpact Challenge 2026, Award of Excellence (3rd Place)<span>Team project "Door-to-Gate", Heraklion International Airport</span></li>
-            <li>EURO Working Group on Multiple Criteria Decision Aiding<span>Member</span></li>
-            <li>Artificial Intelligence and Applications in Management (2024)<span>Book, co-author</span></li>
-            <li>Data Science Laboratory, Technical University of Crete<span>Doctoral research</span></li>
-          </ul>
+        <div class="principle">
+          <div class="num">02</div>
+          <h3>Stated method</h3>
+          <p>Sources, assumptions and limitations are written down with every deliverable.</p>
+        </div>
+        <div class="principle">
+          <div class="num">03</div>
+          <h3>Decision orientation</h3>
+          <p>Analysis is framed around the decision it informs. Where objectives conflict, multi-criteria decision analysis makes the trade-offs visible.</p>
+        </div>
+        <div class="principle">
+          <div class="num">04</div>
+          <h3>Independence</h3>
+          <p>Each venture keeps its own mandate. Advisory work does not shape the Observatory’s findings or the editorial content of Aviationlife.gr.</p>
         </div>
       </div>
     </div>
@@ -248,38 +256,58 @@ footer .note{font-size:.88rem;color:var(--mist);max-width:80ch;border-top:1px so
 
   <section id="founder" aria-labelledby="founder-title">
     <div class="wrap">
-      <div class="sec-head">
-        <div class="label">05 | Founder</div>
+      <div class="head">
+        <p class="label">Founder</p>
       </div>
       <div class="founder">
-        <div class="who">
+        <div>
           <h3 id="founder-title">Dimitris Zopounidis</h3>
-          <div class="label">Founder</div>
+          <p class="label">Founder</p>
         </div>
         <div class="bio">
-          <p>Dimitris Zopounidis is a PhD Candidate in Business Analytics and Data-to-Decision Strategy at the Data Science Laboratory, Technical University of Crete. His work combines business analytics, multiple criteria decision analysis and machine learning, with a focus on aviation, tourism and infrastructure.</p>
-          <p>He founded Zopounidis Analytics &amp; Advisory, the Crete Aviation Observatory and Aviationlife.gr.</p>
+          <p>Dimitris Zopounidis is a PhD Candidate in Business Analytics and Data-to-Decision Strategy at the Data Science Laboratory, School of Production Engineering and Management, Technical University of Crete. His work combines business analytics, multiple criteria decision analysis and machine learning, applied to aviation, tourism, infrastructure and finance.</p>
+          <ul class="facts">
+            <li>Founder of Zopounidis Analytics &amp; Advisory, the Crete Aviation Observatory and Aviationlife.gr</li>
+            <li>Member, EURO Working Group on Multiple Criteria Decision Aiding</li>
+          </ul>
+          <div class="latest flat">
+            <p class="label">Latest</p>
+            <ul>
+              <li><time datetime="2026-11">November 2026</time><h3>From Data to Decisions: Europe’s New Challenge</h3><p>An analysis of the quality of public decision-making and its link to European competitiveness, published on LinkedIn.</p></li>
+              <li><time datetime="2026-07">July 2026</time><h3>SkyImpact Challenge 2026: Award of Excellence</h3><p>Third place for the team project Door-to-Gate, as a member of the interdisciplinary team.</p></li>
+            </ul>
+          </div>
           <div class="links">
-            <a href="https://www.linkedin.com/in/dimitriszopounidis/">LinkedIn →</a>
-            <a href="https://www.linkedin.com/company/zopounidis-group/">Group on LinkedIn →</a>
-            <a href="https://dimitriszopounidisdslab.github.io/dzopounidis.github.io/">Scientific portfolio →</a>
+            <a href="https://dimitriszopounidisdslab.github.io/dzopounidis.github.io/">Scientific portfolio</a>
+            <a href="https://www.linkedin.com/in/dimitriszopounidis/">LinkedIn</a>
           </div>
         </div>
       </div>
     </div>
   </section>
+
+  <section id="contact" class="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="head">
+        <p class="label">Contact</p>
+        <h2 id="contact-title">Write to the Group.</h2>
+        <p>Enquiries for any of the ventures are answered personally, by email.</p>
+      </div>
+      <a class="mail" href="mailto:zopounidis.analytics@gmail.com">zopounidis.analytics@gmail.com</a>
+    </div>
+  </section>
 </main>
 
-<footer class="site" id="contact">
+<footer class="site">
   <div class="wrap">
-    <div class="top">
-      <img class="wm" src="zopounidis-group-wordmark-paper.svg" alt="Zopounidis Group">
-      <div class="contact">
-        <a href="mailto:zopounidis.analytics@gmail.com">zopounidis.analytics@gmail.com</a>
-      </div>
-    </div>
-    <p class="note">Zopounidis Group is the collective name for the ventures founded by Dimitris Zopounidis. It is not a separate legal entity; each venture operates under its own name and terms. © 2026</p>
+    <img src="zg-wordmark-reversed.svg" alt="Zopounidis Group" width="215" height="28">
+    <p>Zopounidis Group is the collective name for the ventures founded by Dimitris Zopounidis. It is not a legal entity; each venture works under its own name and terms. © 2026</p>
   </div>
 </footer>
+<script>
+(function(){var b=document.querySelector('.menu'),n=document.querySelector('header.site nav');if(!b||!n)return;
+b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});
+n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');b.setAttribute('aria-expanded','false');}});})();
+</script>
 </body>
 </html>
